@@ -1,0 +1,8 @@
+# 결과 재현을 위해 버전 고정 (다른 버전에서는 소수점 넷째 자리가 조금 달라질 수 있음)
+pandas==3.0.3
+numpy==2.4.6
+scikit-learn==1.9.0
+lightgbm==4.7.0
+matplotlib==3.11.0
+jupyter
+pyarrow==23.0.1
