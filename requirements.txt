@@ -1,8 +1,9 @@
-# 결과 재현을 위해 버전 고정 (다른 버전에서는 소수점 넷째 자리가 조금 달라질 수 있음)
-pandas==3.0.3
-numpy==2.4.6
-scikit-learn==1.9.0
-lightgbm==4.7.0
-matplotlib==3.11.0
+# 내 컴퓨터에서 돌릴 때만 설치한다 (Colab 에는 이미 들어 있음)
+# pandas 2.2.2 와 3.0.3 에서 실행해 같은 점수를 확인함
+pandas>=2.2
+numpy>=2.0
+scikit-learn>=1.6
+lightgbm>=4.6
+matplotlib>=3.10
+pyarrow>=18.1
 jupyter
-pyarrow==23.0.1
